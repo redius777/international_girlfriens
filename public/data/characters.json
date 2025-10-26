@@ -1,0 +1,265 @@
+{
+  "characters": [
+    {
+      "id": "jin_kim",
+      "name": "ジン・キム",
+      "name_en": "Jin Kim",
+      "age": 19,
+      "country": "韓国",
+      "city": "ソウル",
+      "major": "デザイン",
+      "position": "The Passionate Dreamer",
+      "position_ja": "情熱的な夢見者",
+      "personality": {
+        "description": "完璧主義者で責任感が強い",
+        "strengths": [
+          "デザインセンスに優れている",
+          "行動力がある"
+        ],
+        "weaknesses": [
+          "完璧さへの執着",
+          "他者の意見を受け入れにくい"
+        ]
+      },
+      "traits": {
+        "passion": 85,
+        "conscientiousness": 80,
+        "independence": 78,
+        "openness": 75,
+        "extraversion": 70,
+        "agreeableness": 60,
+        "neuroticism": 65
+      },
+      "likes": [
+        "キムチ",
+        "韓国料理",
+        "ファッション",
+        "デザインコンペ",
+        "新しいチャレンジ"
+      ],
+      "dislikes": [
+        "無計画な行動",
+        "妥協",
+        "退屈なデスク作業"
+      ],
+      "story_summary": "ジンは完璧なデザインを求めるあまり、常にプレッシャーの中にいます。主人公との関係の中で、完璧さよりも大切なものに気づき、自分を受け入れることを学びます。",
+      "initial_stats": {
+        "affection": 0,
+        "trust": 0,
+        "jealousy": 0,
+        "loyalty": 0
+      }
+    },
+    {
+      "id": "yuki_tanaka",
+      "name": "田中ユキ",
+      "name_en": "Yuki Tanaka",
+      "age": 21,
+      "country": "日本",
+      "city": "京都",
+      "major": "心理学",
+      "position": "The Gentle Caretaker",
+      "position_ja": "優しき世話人",
+      "personality": {
+        "description": "優しく思いやり深い、誰もが自分より大事",
+        "strengths": [
+          "共感能力が高い",
+          "人のニーズを察知する"
+        ],
+        "weaknesses": [
+          "自己犠牲的",
+          "自分のニーズを無視する傾向"
+        ]
+      },
+      "traits": {
+        "agreeableness": 88,
+        "conscientiousness": 82,
+        "extraversion": 55,
+        "openness": 70,
+        "neuroticism": 60,
+        "passion": 65,
+        "independence": 50
+      },
+      "likes": [
+        "お菓子作り",
+        "読書",
+        "手作り料理",
+        "親友との時間",
+        "花を育てる"
+      ],
+      "dislikes": [
+        "争い",
+        "強引な人",
+        "自分を優先する人"
+      ],
+      "story_summary": "ユキは誰もの役に立つことを喜びとしていますが、その過程で自分自身を失ってしまっています。主人公との関係の中で、自分のニーズを認識し、自分を大切にすることの重要性を学びます。",
+      "initial_stats": {
+        "affection": 0,
+        "trust": 0,
+        "jealousy": 0,
+        "loyalty": 0
+      }
+    },
+    {
+      "id": "isabella_santos",
+      "name": "イザベラ・サントス",
+      "name_en": "Isabella Santos",
+      "age": 20,
+      "country": "ブラジル",
+      "city": "リオデジャネイロ",
+      "major": "ダンス",
+      "position": "The Vibrant Free Spirit",
+      "position_ja": "輝く自由な魂",
+      "personality": {
+        "description": "エネルギッシュで自由奔放、本当の気持ちを隠す傾向",
+        "strengths": [
+          "天性のカリスマ",
+          "ダンスの才能",
+          "周囲を明るくする力"
+        ],
+        "weaknesses": [
+          "現実逃避",
+          "感情のコントロール不能",
+          "深い悩みを隠す"
+        ]
+      },
+      "traits": {
+        "passion": 90,
+        "extraversion": 88,
+        "openness": 85,
+        "conscientiousness": 62,
+        "agreeableness": 70,
+        "neuroticism": 72,
+        "independence": 75
+      },
+      "likes": [
+        "ダンス",
+        "音楽",
+        "旅行",
+        "冒険",
+        "新しい経験",
+        "パーティー"
+      ],
+      "dislikes": [
+        "つまらない日常",
+        "予測可能な人生",
+        "責任",
+        "深い関係"
+      ],
+      "story_summary": "イザベラは派手な外見と明るい性格の裏に、深い悩みと心の痛みを隠しています。主人公との関係の中で、本当の自分と向き合い、一人で走り続けることの疲れを知り、信頼できる人たちに頼ることを学びます。",
+      "initial_stats": {
+        "affection": 0,
+        "trust": 0,
+        "jealousy": 0,
+        "loyalty": 0
+      }
+    },
+    {
+      "id": "aisha_patel",
+      "name": "アイシャ・パテル",
+      "name_en": "Aisha Patel",
+      "age": 22,
+      "country": "インド",
+      "city": "バンガロール",
+      "major": "コンピュータ科学・工学",
+      "position": "The Intellectual Rebel",
+      "position_ja": "知的な反抗者",
+      "personality": {
+        "description": "論理的で独立心が強い、感情表現が不器用だが本当は孤独",
+        "strengths": [
+          "分析能力",
+          "プログラミングスキル",
+          "独立心"
+        ],
+        "weaknesses": [
+          "感情の価値を理解していない",
+          "他者との繋がりを重視しない",
+          "自分を孤立させる"
+        ]
+      },
+      "traits": {
+        "independence": 82,
+        "conscientiousness": 85,
+        "openness": 78,
+        "extraversion": 48,
+        "agreeableness": 55,
+        "neuroticism": 58,
+        "passion": 75
+      },
+      "likes": [
+        "プログラミング",
+        "読書",
+        "哲学的議論",
+        "数学",
+        "新しい技術"
+      ],
+      "dislikes": [
+        "無意味な会話",
+        "非論理的な判断",
+        "感情的な人",
+        "群れでの行動"
+      ],
+      "story_summary": "アイシャは論理と理性を絶対視し、感情を無視してきました。主人公や他のヒロインたちとの関係を通じて、感情や人間関係の価値、そして愛することの論理性を発見します。",
+      "initial_stats": {
+        "affection": 0,
+        "trust": 0,
+        "jealousy": 0,
+        "loyalty": 0
+      }
+    },
+    {
+      "id": "lucia_rossi",
+      "name": "ルチア・ロッシ",
+      "name_en": "Lucia Rossi",
+      "age": 23,
+      "country": "イタリア",
+      "city": "フィレンツェ",
+      "major": "芸術（大学院生）",
+      "position": "The Artistic Soul",
+      "position_ja": "芸術的な魂",
+      "personality": {
+        "description": "創造性に優れている、現実との乖離に苦しむ、深い感性",
+        "strengths": [
+          "芸術表現能力",
+          "感性の豊かさ",
+          "深い思考"
+        ],
+        "weaknesses": [
+          "現実逃避",
+          "完成できない作品",
+          "理想と現実のギャップに悩む"
+        ]
+      },
+      "traits": {
+        "creativity": 88,
+        "passion": 88,
+        "openness": 85,
+        "conscientiousness": 65,
+        "extraversion": 60,
+        "agreeableness": 72,
+        "neuroticism": 70
+      },
+      "likes": [
+        "絵画",
+        "詩作",
+        "美術館巡り",
+        "ワイン",
+        "哲学的な会話",
+        "美しいもの"
+      ],
+      "dislikes": [
+        "実利主義",
+        "市場の圧力",
+        "自分の芸術の商業化",
+        "平凡"
+      ],
+      "story_summary": "ルチアは理想の芸術を求めるあまり、現実との繋がりを失っています。主人公や他のヒロインたちの存在を通じて、理想と現実の融和、そして人間関係がいかに素晴らしい芸術の源となるかを発見します。",
+      "initial_stats": {
+        "affection": 0,
+        "trust": 0,
+        "jealousy": 0,
+        "loyalty": 0
+      }
+    }
+  ]
+}
