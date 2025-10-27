@@ -1,0 +1,826 @@
+{
+  "id": "stage_1",
+  "title": "ステージ1: 出会いと関係構築",
+  "description": "5人のヒロインと出会い、基本的な関係を構築するステージ",
+  "scenes": [
+    {
+      "id": "intro",
+      "title": "ゲーム開始",
+      "stage": 1,
+      "location": "東京・大学キャンパス",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "text": "東京の大学キャンパス。春の陽気な日差しが降り注ぐ中、あなたは新しい学期を迎えました。"
+        },
+        {
+          "speaker": "narrator",
+          "text": "この大学には世界中から留学生が集まっており、様々な国の人々と出会うことができます。"
+        },
+        {
+          "speaker": "narrator",
+          "text": "あなたの名前は大和田陽人、20歳。普通の大学生ですが、これから起こる出来事は、あなたの人生を大きく変えることになります..."
+        }
+      ],
+      "next_scene_id": "meet_jin_intro"
+    },
+    {
+      "id": "meet_jin_intro",
+      "title": "ジン・キムとの出会い",
+      "stage": 1,
+      "character_id": "jin_kim",
+      "location": "大学カフェテリア",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "text": "カフェテリアで昼食を取っていると、デザイン学科の掲示板の前で困っている女性を見かけました。"
+        },
+        {
+          "speaker": "narrator",
+          "text": "韓国人らしき彼女は、ファッション雑誌のような服装をしており、完璧にコーディネートされています。"
+        },
+        {
+          "speaker": "jin_kim",
+          "text": "あの...すみません、日本語でこの掲示の内容を教えていただけますか？",
+          "emotion": "worried"
+        }
+      ],
+      "choices": [
+        {
+          "id": "help_jin",
+          "text": "もちろん、手伝いますよ",
+          "description": "誠実に手助けする",
+          "stat_changes": {
+            "jin_kim": {
+              "affection": 10,
+              "trust": 8
+            }
+          },
+          "next_scene_id": "jin_first_date_setup"
+        },
+        {
+          "id": "ignore_jin",
+          "text": "ごめん、急いでるんだ",
+          "description": "冷淡に断る",
+          "stat_changes": {
+            "jin_kim": {
+              "affection": -5,
+              "trust": -3
+            }
+          },
+          "next_scene_id": "meet_yuki_intro"
+        }
+      ]
+    },
+    {
+      "id": "jin_first_date_setup",
+      "title": "ジンとの会話",
+      "stage": 1,
+      "character_id": "jin_kim",
+      "location": "大学カフェテリア",
+      "dialogue": [
+        {
+          "speaker": "jin_kim",
+          "text": "ありがとうございます！助かりました。私、ジン・キムです。ソウルから来ました。",
+          "emotion": "happy"
+        },
+        {
+          "speaker": "narrator",
+          "text": "彼女は笑顔でお礼を言い、あなたに名刺を差し出しました。デザイナー志望のようです。"
+        },
+        {
+          "speaker": "jin_kim",
+          "text": "今度、デザインコンペに出すための作品を作っているんです。もしよかったら、意見を聞かせてもらえませんか？",
+          "emotion": "neutral"
+        }
+      ],
+      "choices": [
+        {
+          "id": "accept_date",
+          "text": "喜んで！いつにしますか？",
+          "description": "積極的に受け入れる",
+          "stat_changes": {
+            "jin_kim": {
+              "affection": 15,
+              "trust": 10
+            }
+          },
+          "next_scene_id": "jin_first_date"
+        },
+        {
+          "id": "hesitate",
+          "text": "うーん、考えさせて...",
+          "description": "躊躇する",
+          "stat_changes": {
+            "jin_kim": {
+              "affection": 5,
+              "trust": 3
+            }
+          },
+          "next_scene_id": "jin_first_date"
+        }
+      ]
+    },
+    {
+      "id": "jin_first_date",
+      "title": "ジンとのファーストデート",
+      "stage": 1,
+      "character_id": "jin_kim",
+      "location": "渋谷・デザインスタジオ",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "text": "数日後、渋谷のデザインスタジオでジンと会いました。"
+        },
+        {
+          "speaker": "jin_kim",
+          "text": "来てくれてありがとう！これが私の作品です。どう思いますか？",
+          "emotion": "happy"
+        },
+        {
+          "speaker": "narrator",
+          "text": "彼女の作品は確かに美しいですが、どこか固さを感じます。完璧を求めすぎているようです。"
+        }
+      ],
+      "choices": [
+        {
+          "id": "honest_feedback",
+          "text": "素晴らしいけど、もっと自由に表現してもいいんじゃない？",
+          "description": "誠実なフィードバック",
+          "stat_changes": {
+            "jin_kim": {
+              "affection": 12,
+              "trust": 15
+            }
+          },
+          "next_scene_id": "jin_date_end"
+        },
+        {
+          "id": "praise_only",
+          "text": "完璧だよ！素晴らしい！",
+          "description": "お世辞を言う",
+          "stat_changes": {
+            "jin_kim": {
+              "affection": 8,
+              "trust": 3
+            }
+          },
+          "next_scene_id": "jin_date_end"
+        },
+        {
+          "id": "criticize",
+          "text": "もっと頑張らないとダメだね",
+          "description": "厳しく批判する",
+          "stat_changes": {
+            "jin_kim": {
+              "affection": -5,
+              "trust": -8
+            }
+          },
+          "next_scene_id": "jin_date_end"
+        }
+      ]
+    },
+    {
+      "id": "jin_date_end",
+      "title": "ジンとのデート終了",
+      "stage": 1,
+      "character_id": "jin_kim",
+      "location": "渋谷・カフェ",
+      "dialogue": [
+        {
+          "speaker": "jin_kim",
+          "text": "今日はありがとう。あなたの意見、参考になりました。",
+          "emotion": "happy"
+        },
+        {
+          "speaker": "narrator",
+          "text": "ジンは満足そうに笑いました。また会えるといいですね。"
+        }
+      ],
+      "next_scene_id": "meet_yuki_intro"
+    },
+    {
+      "id": "meet_yuki_intro",
+      "title": "田中ユキとの出会い",
+      "stage": 1,
+      "character_id": "yuki_tanaka",
+      "location": "大学図書館",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "text": "図書館で勉強していると、心理学の本を大量に持った女性が隣の席に座りました。"
+        },
+        {
+          "speaker": "narrator",
+          "text": "京都弁の柔らかい雰囲気を持つ彼女は、優しい笑顔であなたに会釈しました。"
+        },
+        {
+          "speaker": "yuki_tanaka",
+          "text": "あの...すみません、この本、もしよかったら一緒に読みませんか？",
+          "emotion": "neutral"
+        }
+      ],
+      "choices": [
+        {
+          "id": "accept_yuki",
+          "text": "ええ、喜んで",
+          "description": "優しく受け入れる",
+          "stat_changes": {
+            "yuki_tanaka": {
+              "affection": 12,
+              "trust": 10
+            }
+          },
+          "next_scene_id": "yuki_library_talk"
+        },
+        {
+          "id": "decline_yuki",
+          "text": "ごめん、一人で集中したいんだ",
+          "description": "断る",
+          "stat_changes": {
+            "yuki_tanaka": {
+              "affection": -3,
+              "trust": -2
+            }
+          },
+          "next_scene_id": "meet_isabella_intro"
+        }
+      ]
+    },
+    {
+      "id": "yuki_library_talk",
+      "title": "ユキとの図書館での会話",
+      "stage": 1,
+      "character_id": "yuki_tanaka",
+      "location": "大学図書館",
+      "dialogue": [
+        {
+          "speaker": "yuki_tanaka",
+          "text": "私、田中ユキって言います。京都から来ました。心理学を勉強してるんです。",
+          "emotion": "happy"
+        },
+        {
+          "speaker": "narrator",
+          "text": "ユキは柔らかい笑顔で自己紹介しました。彼女から温かい雰囲気が伝わってきます。"
+        },
+        {
+          "speaker": "yuki_tanaka",
+          "text": "あの...もしよかったら、今度カフェで一緒にお茶しませんか？",
+          "emotion": "neutral"
+        }
+      ],
+      "choices": [
+        {
+          "id": "yuki_accept_cafe",
+          "text": "ぜひ！楽しみにしています",
+          "description": "喜んで受け入れる",
+          "stat_changes": {
+            "yuki_tanaka": {
+              "affection": 15,
+              "trust": 12
+            }
+          },
+          "next_scene_id": "yuki_first_date"
+        },
+        {
+          "id": "yuki_maybe",
+          "text": "時間があれば...",
+          "description": "曖昧に答える",
+          "stat_changes": {
+            "yuki_tanaka": {
+              "affection": 5,
+              "trust": 3
+            }
+          },
+          "next_scene_id": "yuki_first_date"
+        }
+      ]
+    },
+    {
+      "id": "yuki_first_date",
+      "title": "ユキとのカフェデート",
+      "stage": 1,
+      "character_id": "yuki_tanaka",
+      "location": "大学近くのカフェ",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "text": "カフェで待ち合わせると、ユキは手作りのクッキーを持ってきていました。"
+        },
+        {
+          "speaker": "yuki_tanaka",
+          "text": "これ、昨日作ったんです。よかったらどうぞ。",
+          "emotion": "happy"
+        },
+        {
+          "speaker": "narrator",
+          "text": "彼女は常に他人のことを気にかけているようです。自分のことはあまり話しません。"
+        }
+      ],
+      "choices": [
+        {
+          "id": "yuki_thank_and_ask",
+          "text": "ありがとう。ユキさんのことも聞かせてください",
+          "description": "感謝しつつ、彼女に興味を示す",
+          "stat_changes": {
+            "yuki_tanaka": {
+              "affection": 15,
+              "trust": 18
+            }
+          },
+          "next_scene_id": "yuki_date_deeper"
+        },
+        {
+          "id": "yuki_just_thank",
+          "text": "美味しい！ありがとう",
+          "description": "お礼だけ言う",
+          "stat_changes": {
+            "yuki_tanaka": {
+              "affection": 8,
+              "trust": 5
+            }
+          },
+          "next_scene_id": "yuki_date_end"
+        }
+      ]
+    },
+    {
+      "id": "yuki_date_deeper",
+      "title": "ユキとの深い会話",
+      "stage": 1,
+      "character_id": "yuki_tanaka",
+      "location": "大学近くのカフェ",
+      "dialogue": [
+        {
+          "speaker": "yuki_tanaka",
+          "text": "私のこと...ですか？いつも人のことばかり気にしてて、自分のことは...",
+          "emotion": "worried"
+        },
+        {
+          "speaker": "narrator",
+          "text": "彼女は少し戸惑いながらも、心を開き始めました。"
+        },
+        {
+          "speaker": "yuki_tanaka",
+          "text": "あなたと話していると、なんだか安心します。",
+          "emotion": "happy"
+        }
+      ],
+      "next_scene_id": "yuki_date_end"
+    },
+    {
+      "id": "yuki_date_end",
+      "title": "ユキとのデート終了",
+      "stage": 1,
+      "character_id": "yuki_tanaka",
+      "location": "大学近くのカフェ",
+      "dialogue": [
+        {
+          "speaker": "yuki_tanaka",
+          "text": "今日は楽しかったです。また会えますか？",
+          "emotion": "happy"
+        },
+        {
+          "speaker": "narrator",
+          "text": "ユキは満足そうに笑いました。"
+        }
+      ],
+      "next_scene_id": "meet_isabella_intro"
+    },
+    {
+      "id": "meet_isabella_intro",
+      "title": "イザベラ・サントスとの出会い",
+      "stage": 1,
+      "character_id": "isabella_santos",
+      "location": "大学ダンススタジオ",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "text": "ダンススタジオから情熱的な音楽が聞こえてきます。"
+        },
+        {
+          "speaker": "narrator",
+          "text": "覗いてみると、ブラジル人らしき女性が一人で踊っていました。彼女の動きは自由で、見ているだけでエネルギーが伝わってきます。"
+        },
+        {
+          "speaker": "isabella_santos",
+          "text": "Oh! 見てた？恥ずかしい！でも...良かったら一緒に踊らない？",
+          "emotion": "happy"
+        }
+      ],
+      "choices": [
+        {
+          "id": "dance_with_isabella",
+          "text": "踊ったことないけど、やってみる！",
+          "description": "チャレンジ精神を見せる",
+          "stat_changes": {
+            "isabella_santos": {
+              "affection": 18,
+              "trust": 10
+            }
+          },
+          "next_scene_id": "isabella_dance_lesson"
+        },
+        {
+          "id": "watch_isabella",
+          "text": "見てるだけでいいかな...",
+          "description": "消極的に断る",
+          "stat_changes": {
+            "isabella_santos": {
+              "affection": 3,
+              "trust": 1
+            }
+          },
+          "next_scene_id": "meet_aisha_intro"
+        }
+      ]
+    },
+    {
+      "id": "isabella_dance_lesson",
+      "title": "イザベラとのダンスレッスン",
+      "stage": 1,
+      "character_id": "isabella_santos",
+      "location": "大学ダンススタジオ",
+      "dialogue": [
+        {
+          "speaker": "isabella_santos",
+          "text": "いいね！私、イザベラ。リオから来たの。さあ、体を動かそう！",
+          "emotion": "happy"
+        },
+        {
+          "speaker": "narrator",
+          "text": "イザベラは笑いながら、あなたの手を取って踊り始めました。"
+        },
+        {
+          "speaker": "isabella_santos",
+          "text": "人生は短い！楽しまなきゃ損よ！",
+          "emotion": "happy"
+        },
+        {
+          "speaker": "narrator",
+          "text": "しかし彼女の目の奥には、何か隠された影が見える気がします。"
+        }
+      ],
+      "choices": [
+        {
+          "id": "ask_isabella_deeper",
+          "text": "楽しいね。でも、何か悩みがあるの？",
+          "description": "彼女の本音を引き出す",
+          "stat_changes": {
+            "isabella_santos": {
+              "affection": 12,
+              "trust": 15
+            }
+          },
+          "next_scene_id": "isabella_opens_up"
+        },
+        {
+          "id": "enjoy_dancing",
+          "text": "本当に楽しい！もっと教えて！",
+          "description": "表面的に楽しむ",
+          "stat_changes": {
+            "isabella_santos": {
+              "affection": 10,
+              "trust": 5
+            }
+          },
+          "next_scene_id": "isabella_date_end"
+        }
+      ]
+    },
+    {
+      "id": "isabella_opens_up",
+      "title": "イザベラが心を開く",
+      "stage": 1,
+      "character_id": "isabella_santos",
+      "location": "大学ダンススタジオ",
+      "dialogue": [
+        {
+          "speaker": "isabella_santos",
+          "text": "...あなた、鋭いね。そう、ずっと走り続けてた。立ち止まるのが怖くて。",
+          "emotion": "worried"
+        },
+        {
+          "speaker": "narrator",
+          "text": "イザベラは初めて、本当の自分を見せてくれました。"
+        },
+        {
+          "speaker": "isabella_santos",
+          "text": "でも...あなたとなら、少し立ち止まってもいいかも。",
+          "emotion": "love"
+        }
+      ],
+      "next_scene_id": "isabella_date_end"
+    },
+    {
+      "id": "isabella_date_end",
+      "title": "イザベラとのレッスン終了",
+      "stage": 1,
+      "character_id": "isabella_santos",
+      "location": "大学ダンススタジオ",
+      "dialogue": [
+        {
+          "speaker": "isabella_santos",
+          "text": "楽しかった！また一緒に踊ろうね！",
+          "emotion": "happy"
+        }
+      ],
+      "next_scene_id": "meet_aisha_intro"
+    },
+    {
+      "id": "meet_aisha_intro",
+      "title": "アイシャ・パテルとの出会い",
+      "stage": 1,
+      "character_id": "aisha_patel",
+      "location": "大学コンピュータ室",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "text": "コンピュータ室で課題をしていると、隣でプログラミングをしている女性が目に入りました。"
+        },
+        {
+          "speaker": "narrator",
+          "text": "インド人らしき彼女は、完全に集中しており、周囲のことなど気にしていないようです。"
+        },
+        {
+          "speaker": "aisha_patel",
+          "text": "...論理エラー。なぜこのコードが動かない？",
+          "emotion": "angry"
+        }
+      ],
+      "choices": [
+        {
+          "id": "help_aisha_code",
+          "text": "もしよかったら、一緒に見ましょうか？",
+          "description": "論理的にサポート",
+          "stat_changes": {
+            "aisha_patel": {
+              "affection": 10,
+              "trust": 12
+            }
+          },
+          "next_scene_id": "aisha_programming_help"
+        },
+        {
+          "id": "leave_aisha",
+          "text": "（そっとしておこう）",
+          "description": "関わらない",
+          "stat_changes": {
+            "aisha_patel": {
+              "affection": 0,
+              "trust": 0
+            }
+          },
+          "next_scene_id": "meet_lucia_intro"
+        }
+      ]
+    },
+    {
+      "id": "aisha_programming_help",
+      "title": "アイシャのプログラミングを手伝う",
+      "stage": 1,
+      "character_id": "aisha_patel",
+      "location": "大学コンピュータ室",
+      "dialogue": [
+        {
+          "speaker": "aisha_patel",
+          "text": "...あなた、プログラミングができるのですか？",
+          "emotion": "neutral"
+        },
+        {
+          "speaker": "narrator",
+          "text": "彼女は少し驚いた様子で、あなたを見ました。"
+        },
+        {
+          "speaker": "aisha_patel",
+          "text": "私はアイシャ・パテル。バンガロールから来ました。論理的な思考ができる人は好きです。",
+          "emotion": "neutral"
+        }
+      ],
+      "choices": [
+        {
+          "id": "logical_discussion",
+          "text": "論理だけでなく、感情も大切ですよ",
+          "description": "感情の価値を伝える",
+          "stat_changes": {
+            "aisha_patel": {
+              "affection": 8,
+              "trust": 15
+            }
+          },
+          "next_scene_id": "aisha_deeper_talk"
+        },
+        {
+          "id": "agree_logic",
+          "text": "論理的思考は確かに重要ですね",
+          "description": "彼女に同意する",
+          "stat_changes": {
+            "aisha_patel": {
+              "affection": 12,
+              "trust": 8
+            }
+          },
+          "next_scene_id": "aisha_date_end"
+        }
+      ]
+    },
+    {
+      "id": "aisha_deeper_talk",
+      "title": "アイシャとの深い議論",
+      "stage": 1,
+      "character_id": "aisha_patel",
+      "location": "大学コンピュータ室",
+      "dialogue": [
+        {
+          "speaker": "aisha_patel",
+          "text": "感情...ですか。それは非効率的だと思っていました。",
+          "emotion": "neutral"
+        },
+        {
+          "speaker": "narrator",
+          "text": "アイシャは少し考え込みました。"
+        },
+        {
+          "speaker": "aisha_patel",
+          "text": "でも...あなたの論理は興味深い。もっと議論したいです。",
+          "emotion": "neutral"
+        }
+      ],
+      "next_scene_id": "aisha_date_end"
+    },
+    {
+      "id": "aisha_date_end",
+      "title": "アイシャとの会話終了",
+      "stage": 1,
+      "character_id": "aisha_patel",
+      "location": "大学コンピュータ室",
+      "dialogue": [
+        {
+          "speaker": "aisha_patel",
+          "text": "今日は...有益でした。また話しましょう。",
+          "emotion": "neutral"
+        }
+      ],
+      "next_scene_id": "meet_lucia_intro"
+    },
+    {
+      "id": "meet_lucia_intro",
+      "title": "ルチア・ロッシとの出会い",
+      "stage": 1,
+      "character_id": "lucia_rossi",
+      "location": "大学美術館",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "text": "大学の美術館で、一人の女性が絵画の前で立ち尽くしていました。"
+        },
+        {
+          "speaker": "narrator",
+          "text": "イタリア人らしき彼女は、まるで絵画と対話しているようです。"
+        },
+        {
+          "speaker": "lucia_rossi",
+          "text": "この絵...美しいけれど、何かが足りない。理想と現実の間には、いつも深い溝がある...",
+          "emotion": "worried"
+        }
+      ],
+      "choices": [
+        {
+          "id": "talk_to_lucia",
+          "text": "あなたにとって、理想とは何ですか？",
+          "description": "哲学的な会話を始める",
+          "stat_changes": {
+            "lucia_rossi": {
+              "affection": 15,
+              "trust": 12
+            }
+          },
+          "next_scene_id": "lucia_art_discussion"
+        },
+        {
+          "id": "leave_lucia",
+          "text": "（邪魔しないでおこう）",
+          "description": "そっとしておく",
+          "stat_changes": {
+            "lucia_rossi": {
+              "affection": 0,
+              "trust": 0
+            }
+          },
+          "next_scene_id": "stage1_check"
+        }
+      ]
+    },
+    {
+      "id": "lucia_art_discussion",
+      "title": "ルチアとの芸術論",
+      "stage": 1,
+      "character_id": "lucia_rossi",
+      "location": "大学美術館",
+      "dialogue": [
+        {
+          "speaker": "lucia_rossi",
+          "text": "...あなた、私と同じように感じているのね。私はルチア・ロッシ。フィレンツェから来ました。",
+          "emotion": "neutral"
+        },
+        {
+          "speaker": "narrator",
+          "text": "ルチアは初めてあなたに目を向けました。"
+        },
+        {
+          "speaker": "lucia_rossi",
+          "text": "理想の芸術を追い求めているけれど...いつも現実が邪魔をする。でも、あなたとの出会いは...何か特別な気がする。",
+          "emotion": "love"
+        }
+      ],
+      "choices": [
+        {
+          "id": "lucia_relationships_art",
+          "text": "人との関係も、芸術の一つかもしれませんね",
+          "description": "新しい視点を提供",
+          "stat_changes": {
+            "lucia_rossi": {
+              "affection": 18,
+              "trust": 20
+            }
+          },
+          "next_scene_id": "lucia_opens_up"
+        },
+        {
+          "id": "lucia_agree",
+          "text": "理想を追い求めることは素晴らしいです",
+          "description": "彼女を励ます",
+          "stat_changes": {
+            "lucia_rossi": {
+              "affection": 10,
+              "trust": 8
+            }
+          },
+          "next_scene_id": "lucia_date_end"
+        }
+      ]
+    },
+    {
+      "id": "lucia_opens_up",
+      "title": "ルチアが心を開く",
+      "stage": 1,
+      "character_id": "lucia_rossi",
+      "location": "大学美術館",
+      "dialogue": [
+        {
+          "speaker": "lucia_rossi",
+          "text": "人との関係が...芸術。その発想は...美しい。",
+          "emotion": "happy"
+        },
+        {
+          "speaker": "narrator",
+          "text": "ルチアの表情が明るくなりました。"
+        },
+        {
+          "speaker": "lucia_rossi",
+          "text": "あなたと話していると、新しいインスピレーションが湧いてくる。また会えますか？",
+          "emotion": "love"
+        }
+      ],
+      "next_scene_id": "lucia_date_end"
+    },
+    {
+      "id": "lucia_date_end",
+      "title": "ルチアとの会話終了",
+      "stage": 1,
+      "character_id": "lucia_rossi",
+      "location": "大学美術館",
+      "dialogue": [
+        {
+          "speaker": "lucia_rossi",
+          "text": "今日は...心が動きました。ありがとう。",
+          "emotion": "happy"
+        }
+      ],
+      "next_scene_id": "stage1_check"
+    },
+    {
+      "id": "stage1_check",
+      "title": "ステージ1進行状況確認",
+      "stage": 1,
+      "location": "あなたの部屋",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "text": "数週間が経ちました。あなたは5人の魅力的な女性たちと出会い、関係を深めてきました。"
+        },
+        {
+          "speaker": "narrator",
+          "text": "それぞれとの関係は順調に進んでいるようですが、全員の好感度を一定以上にしないと、次のステージには進めません。"
+        },
+        {
+          "speaker": "narrator",
+          "text": "ここで現在の進行状況を確認しましょう。"
+        }
+      ],
+      "stage_completion_check": true,
+      "next_scene_id": "stage2_intro"
+    }
+  ]
+}
